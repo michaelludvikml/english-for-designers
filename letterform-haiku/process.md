@@ -15,15 +15,15 @@ My letterform is a lowercase **i**. Two everyday objects make up the letter: an 
 
 ### Source photos
 
-![Product photo of an open white AirPods case with two earbuds above a silver Cybertruck seen from the front corner, both on a black background.](img/letterform-i-source-airpods-and-cybertruck-photos.png)
+![Product photo of an open white AirPods case with two earbuds above a silver Cybertruck seen from the front corner, both on a black background.](img/Kreslici%CC%81%20pla%CC%81tno%201%20kopie_3.png)
 
 ### Vector version
 
-![The letter i drawn in flat vector shapes on a near-black background. A white AirPods case is the dot, and a grey Cybertruck seen from above is the stem.](img/letterform-i-vector-airpods-case-and-cybertruck.png)
+![The letter i drawn in flat vector shapes on a near-black background. A white AirPods case is the dot, and a grey Cybertruck seen from above is the stem.](img/Kreslici%CC%81%20pla%CC%81tno%201%20kopie.png)
 
 ### Silhouette test
 
-![A solid light-grey silhouette of the letter i on a near-black background. A rounded square is the dot, and a long narrow car shape is the stem.](img/letterform-i-silhouette.png)
+![A solid light-grey silhouette of the letter i on a near-black background. A rounded square is the dot, and a long narrow car shape is the stem.](img/Kreslici%CC%81%20pla%CC%81tno%201%20kopie_1.png)
 
 ## Alternate Alt Text
 
