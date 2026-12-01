@@ -1,4 +1,4 @@
-# First Impressions: Five Minutes or Less
+# Presentation: First Impressions
 
 A short presentation of my design work, built around one idea: **a smile is the shortest distance between people and great design.**
 
