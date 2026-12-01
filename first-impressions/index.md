@@ -4,6 +4,10 @@ A short presentation of my design work, built around one idea: **a smile is the 
 
 Slogan: *Make your brand smile.*
 
+## Presentation
+
+[Open the presentation](slides.html). Use the arrow keys or click to move through the slides, press **N** for speaker notes and **F** for fullscreen.
+
 ## The Story
 
 1. **Problem.** Most brands look the same, so people do not remember them.
